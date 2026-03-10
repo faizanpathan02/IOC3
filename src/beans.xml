@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="department1" class="com.Department">
+        <property name="did" value="1"/>
+        <property name="dname" value="IT"/>
+    </bean>
+
+    <bean id="department" class="com.Department">
+        <property name="did" value="2"/>
+        <property name="dname" value="CS"/>
+    </bean>
+
+
+
+    <bean id="emp" class="com.Employee" autowire="byName">
+        <property name="eid" value="101"/>
+        <property name="ename" value="Faizan"/>
+<!--        <property name="department" ref="dept"/>-->
+    </bean>
+
+</beans>
